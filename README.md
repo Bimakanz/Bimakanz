@@ -57,7 +57,7 @@ Powered by music, late-night coding, and questionable debugging decisions.
 ### GitHub Activity
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bimakanz&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e134eb&icon_color=e134eb&text_color=c9d1d9" alt="Bimakanz GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bimakanz&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0d1117&title_color=e134eb&icon_color=e134eb&text_color=c9d1d9" alt="Bimakanz GitHub Stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bimakanz&layout=compact&hide_border=true&bg_color=0d1117&title_color=e134eb&text_color=c9d1d9" alt="Bimakanz Top Languages" />
 </div>
 
