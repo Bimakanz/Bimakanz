@@ -36,36 +36,21 @@ Powered by music, late-night coding, and questionable debugging decisions.
 
 ---
 
-### Now Playing 🎧
-
-<!--
-  SPOTIFY NOW PLAYING (Aktif secara default)
-  Cara aktifkan:
-  1. Buka https://spotify-github-profile.kittinanx.com/api/login
-  2. Login dengan akun Spotify kamu, nanti muncul URL dengan parameter `uid=...`
-  3. Ganti `YOUR_SPOTIFY_UID` di bawah dengan uid milikmu
--->
+### Listening To 🎧
 
 <div align="center">
   <a href="https://open.spotify.com/user/kfuqct9yrhtlfrfrsplci965u">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=kfuqct9yrhtlfrfrsplci965u&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&interchange=false&bar_color=e134eb&bar_color_cover=true" alt="Spotify Now Playing" />
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=kfuqct9yrhtlfrfrsplci965u&cover_image=true&theme=novatorem&show_offline=false&background_color=0d1117&interchange=false&bar_color=e134eb&bar_color_cover=true" alt="Spotify Now Playing" />
   </a>
 </div>
 
-<!--
-  OPSIONAL: YOUTUBE / YOUTUBE MUSIC (via Last.fm)
-  Kalau kamu lebih sering dengar musik di YouTube atau YouTube Music:
-  1. Buat akun gratis di https://www.last.fm
-  2. Pasang ekstensi browser "Web Scrobbler" (PC) atau "Pano Scrobbler" (Android) untuk sinkronisasi YouTube / YT Music ke Last.fm
-  3. Hapus/comment blok Spotify di atas, lalu uncomment blok di bawah ini
-  4. Ganti `YOUR_LASTFM_USERNAME` dengan username Last.fm kamu
+<br />
 
 <div align="center">
-  <a href="https://www.last.fm/user/YOUR_LASTFM_USERNAME">
-    <img src="https://lastfm-recently-played.vercel.app/api?user=YOUR_LASTFM_USERNAME&count=3" alt="Recently Played on YouTube Music" />
+  <a href="https://open.spotify.com/user/kfuqct9yrhtlfrfrsplci965u">
+    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=kfuqct9yrhtlfrfrsplci965u&width=1000&radius=0&footer=wave" alt="Spotify Recently Played" />
   </a>
 </div>
--->
 
 ---
 
