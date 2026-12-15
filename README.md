@@ -57,14 +57,14 @@ Powered by music, late-night coding, and questionable debugging decisions.
 ### GitHub Activity
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bimakanz&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0d1117&title_color=e134eb&icon_color=e134eb&text_color=c9d1d9" alt="Bimakanz GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bimakanz&layout=compact&hide_border=true&bg_color=0d1117&title_color=e134eb&text_color=c9d1d9" alt="Bimakanz Top Languages" />
+  <img align="top" width="49%" src="https://github-readme-stats.vercel.app/api?username=Bimakanz&show_icons=true&include_all_commits=true&rank_icon=github&card_width=410&hide_border=true&bg_color=0d1117&title_color=e134eb&icon_color=e134eb&text_color=c9d1d9" alt="Bimakanz GitHub Stats" />
+  <img align="top" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bimakanz&layout=compact&langs_count=6&card_width=410&hide_border=true&bg_color=0d1117&title_color=e134eb&text_color=c9d1d9" alt="Bimakanz Top Languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Bimakanz&hide_border=true&background=0d1117&ring=e134eb&fire=e134eb&currStreakLabel=e134eb&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=1f2328" alt="Bimakanz GitHub Streak" />
+  <img width="99%" src="https://streak-stats.demolab.com/?user=Bimakanz&card_width=824&card_height=185&hide_border=true&background=0d1117&ring=e134eb&fire=e134eb&currStreakLabel=e134eb&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=1f2328" alt="Bimakanz GitHub Streak" />
 </div>
 
 <!-- code. sleep. repeat. maybe. -->
