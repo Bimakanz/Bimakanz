@@ -40,7 +40,7 @@ Powered by music, late-night coding, and questionable debugging decisions.
 
 <div align="left">
   <a href="https://open.spotify.com/user/kfuqct9yrhtlfrfrsplci965u">
-    <img width="100%" src="https://spotify-github-profile.kittinanx.com/api/view?uid=kfuqct9yrhtlfrfrsplci965u&cover_image=true&theme=default&show_offline=false&background_color=0d1117&interchange=false&bar_color=e134eb&bar_color_cover=true" alt="Spotify Now Playing" />
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=kfuqct9yrhtlfrfrsplci965u&cover_image=true&theme=default&show_offline=false&background_color=0d1117&interchange=false&bar_color=e134eb&bar_color_cover=true" alt="Spotify Now Playing" />
   </a>
 </div>
 
@@ -56,14 +56,14 @@ Powered by music, late-night coding, and questionable debugging decisions.
 
 ### GitHub Activity
 
-<div align="left">
+<div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bimakanz&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e134eb&icon_color=e134eb&text_color=c9d1d9" alt="Bimakanz GitHub Stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bimakanz&layout=compact&hide_border=true&bg_color=0d1117&title_color=e134eb&text_color=c9d1d9" alt="Bimakanz Top Languages" />
 </div>
 
 <br />
 
-<div align="left">
+<div align="center">
   <img src="https://streak-stats.demolab.com/?user=Bimakanz&hide_border=true&background=0d1117&ring=e134eb&fire=e134eb&currStreakLabel=e134eb&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=1f2328" alt="Bimakanz GitHub Streak" />
 </div>
 
