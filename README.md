@@ -1,4 +1,4 @@
-<div align="center">
+<div align="left">
 
 # 🐱 Bimasena Wiryaatmaja Yusuf
 
@@ -38,7 +38,7 @@ Powered by music, late-night coding, and questionable debugging decisions.
 
 ### Listening To 🎧
 
-<div align="center">
+<div align="left">
   <a href="https://open.spotify.com/user/kfuqct9yrhtlfrfrsplci965u">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=kfuqct9yrhtlfrfrsplci965u&cover_image=true&theme=novatorem&show_offline=false&background_color=0d1117&interchange=false&bar_color=e134eb&bar_color_cover=true" alt="Spotify Now Playing" />
   </a>
@@ -46,7 +46,7 @@ Powered by music, late-night coding, and questionable debugging decisions.
 
 <br />
 
-<div align="center">
+<div align="left">
   <a href="https://open.spotify.com/user/kfuqct9yrhtlfrfrsplci965u">
     <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=kfuqct9yrhtlfrfrsplci965u&width=1000&radius=0&footer=wave" alt="Spotify Recently Played" />
   </a>
@@ -56,14 +56,14 @@ Powered by music, late-night coding, and questionable debugging decisions.
 
 ### GitHub Activity
 
-<div align="center">
+<div align="left">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bimakanz&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e134eb&icon_color=e134eb&text_color=c9d1d9" alt="Bimakanz GitHub Stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bimakanz&layout=compact&hide_border=true&bg_color=0d1117&title_color=e134eb&text_color=c9d1d9" alt="Bimakanz Top Languages" />
 </div>
 
 <br />
 
-<div align="center">
+<div align="left">
   <img src="https://streak-stats.demolab.com/?user=Bimakanz&hide_border=true&background=0d1117&ring=e134eb&fire=e134eb&currStreakLabel=e134eb&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=1f2328" alt="Bimakanz GitHub Streak" />
 </div>
 
