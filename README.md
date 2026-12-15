@@ -40,7 +40,7 @@ Powered by music, late-night coding, and questionable debugging decisions.
 
 <div align="left">
   <a href="https://open.spotify.com/user/kfuqct9yrhtlfrfrsplci965u">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=kfuqct9yrhtlfrfrsplci965u&cover_image=true&theme=novatorem&show_offline=false&background_color=0d1117&interchange=false&bar_color=e134eb&bar_color_cover=true" alt="Spotify Now Playing" />
+    <img width="100%" src="https://spotify-github-profile.kittinanx.com/api/view?uid=kfuqct9yrhtlfrfrsplci965u&cover_image=true&theme=default&show_offline=false&background_color=0d1117&interchange=false&bar_color=e134eb&bar_color_cover=true" alt="Spotify Now Playing" />
   </a>
 </div>
 
@@ -48,7 +48,7 @@ Powered by music, late-night coding, and questionable debugging decisions.
 
 <div align="left">
   <a href="https://open.spotify.com/user/kfuqct9yrhtlfrfrsplci965u">
-    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=kfuqct9yrhtlfrfrsplci965u&width=1000&radius=0&footer=wave" alt="Spotify Recently Played" />
+    <img width="100%" src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=kfuqct9yrhtlfrfrsplci965u&width=1000&radius=0&footer=wave" alt="Spotify Recently Played" />
   </a>
 </div>
 
